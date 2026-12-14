@@ -99,7 +99,7 @@ which bash
 
 ### Creating first bash script
 
-Link: [Github](https://github.com/KaviV23/learning-exb/tree/main/shell-scripting/bash)  
+Link: [Github](https://github.com/kaviarchive/learning-exb/tree/main/shell-scripting/bash)  
 File: [run_all.sh](./run_all.sh)
 
 ```
